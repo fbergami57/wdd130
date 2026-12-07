@@ -1,14 +1,117 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Home | White Water Rafting</title>
+    <meta name="description" content="Experience thrilling and safe guided whitewater rafting trips down free-flowing rivers with all watercraft, life jackets, and gear provided for individuals and groups.">
+    <meta name="author" content="Fabio Bergami">
+    <!-- My CSS -->
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
+    <header>
+        <img src="images/logo.png" alt="Canyon Current Rafting logo featuring golden canyon cliffs and flowing blue rapids">
+        <div id="logo">White Water Rafting</div>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="hero home-hero">
+            <img src="images/hero.jpg" alt="Rafters paddling together through surging whitewater rapids in a blue raft">
+            <h1>Conquer the Rapids with White Water Rafting</h1>
+            <div class="hero-banner">
+                <p>Thrilling, guide-led rafting trips on free-flowing rivers with all watercraft and safety gear provided.</p>
+                <a href="trips.html" class="cta-button">View Our Trips</a>
+            </div>
+        </div>
 
+        <section class="home-offerings">
+            <h2>Experience Safe &amp; Thrilling River Adventures</h2>
+            <p class="offerings-intro">We organize guided whitewater rafting trips down free-flowing rivers for individuals, families, and groups—providing commercial watercraft, life jackets, and experienced guides.</p>
+            <div class="offerings-grid">
+                <article class="offering-card">
+                    <img src="images/angry-river.jpg" alt="Yellow raft with guided crew navigating turquoise river rapids between rocky canyon walls">
+                    <div class="offering-body">
+                        <h3>Guided Whitewater Expeditions</h3>
+                        <p>Navigate free-flowing canyon rivers alongside certified guides who read every rapid, creating a safe and exhilarating ride for every paddler.</p>
+                    </div>
+                </article>
+                <article class="offering-card">
+                    <img src="images/half-day-adventure.jpg" alt="Rafting group wearing helmets and life jackets paddling together through foamy rapids">
+                    <div class="offering-body">
+                        <h3>Safety &amp; Quality Gear Included</h3>
+                        <p>Every trip includes commercial non-motorized rafts, paddles, helmets, and fitted life jackets, plus a thorough safety briefing before launching.</p>
+                    </div>
+                </article>
+                <article class="offering-card">
+                    <img src="images/big-mallard.jpg" alt="Scenic view of a turquoise mountain river winding through forested canyon cliffs">
+                    <div class="offering-body">
+                        <h3>Routes for Every Skill Level</h3>
+                        <p>From scenic half-day floats to adrenaline-filled rapid runs, we offer carefully chosen river stretches for beginners and seasoned adventurers alike.</p>
+                    </div>
+                </article>
+                <article class="offering-card">
+                    <img src="images/conquered-the-rapids.jpg" alt="Smiling rafting group celebrating with paddles raised beside their orange raft">
+                    <div class="offering-body">
+                        <h3>Individuals, Families &amp; Groups</h3>
+                        <p>Book a solo adventure, a family weekend, or a corporate team-building outing and experience the thrill of teamwork on the water.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-action-grid">
+            <div class="home-cta">
+                <h2>Plan Your Next River Trip</h2>
+                <p>Ready to trade the ordinary for rushing rapids and unforgettable canyon views? Browse our guided river packages and pick the trip that fits your crew.</p>
+                <ul class="cta-highlights">
+                    <li>Experienced, safety-certified river guides</li>
+                    <li>Rafts, paddles, helmets, and life jackets included</li>
+                    <li>Flexible trips for individuals, families, and groups</li>
+                </ul>
+                <a href="trips.html" class="cta-button">Explore All Trips</a>
+            </div>
+
+            <div class="home-newsletter">
+                <h2>Sign Up for Our Newsletter</h2>
+                <p>Join our river community for seasonal water updates, new trip dates, and exclusive booking specials.</p>
+                <form class="newsletter-form" action="#" method="post">
+                    <div class="newsletter-field">
+                        <label for="newsletter-name">Name</label>
+                        <input type="text" id="newsletter-name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="newsletter-field">
+                        <label for="newsletter-email">Email</label>
+                        <input type="email" id="newsletter-email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <button type="submit">Subscribe Now</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 | Whitewater Rafting | Fabio Bergami</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook Icon">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.png" alt="LinkedIn Icon">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram Icon">
+            </a>
+        </nav>
+    </footer>
 </body>
 
 </html>
