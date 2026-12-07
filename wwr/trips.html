@@ -1,14 +1,251 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Trips | White Water Rafting</title>
+    <meta name="description" content="Explore guided whitewater rafting trips for beginners, families, and thrill seekers. Compare river classes, trip durations, included safety gear, and pricing.">
+    <meta name="author" content="Fabio Bergami">
+    <!-- My CSS -->
+    <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
 <body>
+    <header>
+        <img src="images/logo.png" alt="Canyon Current Rafting logo featuring golden canyon cliffs and flowing blue rapids">
+        <div id="logo">White Water Rafting</div>
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html" aria-current="page">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="hero trips-hero">
+            <img src="images/big-mallard.jpg" alt="Turquoise mountain river winding through forested canyon cliffs with rafters entering whitewater">
+            <h1>Guided Whitewater Rafting Trips</h1>
+            <div class="hero-banner">
+                <p>Choose from calm scenic floats to high-adrenaline rapids—all led by experienced guides with full watercraft and safety gear provided.</p>
+                <a href="contact.html" class="cta-button">Contact Us to Book</a>
+            </div>
+        </div>
 
+        <section class="trips-showcase">
+            <h2>Our Featured River Adventures</h2>
+            <p class="trips-intro">Every rafting trip takes you down free-flowing rivers in commercial non-motorized rafts with certified guides, fitted life jackets, helmets, and paddles included.</p>
+            <div class="trips-grid">
+                <article class="trip-card">
+                    <img src="images/conquered-the-rapids.jpg" alt="Smiling group of rafters in life jackets and helmets celebrating beside their raft">
+                    <div class="trip-body">
+                        <h3>Scenic Canyon Family Float</h3>
+                        <ul class="trip-meta">
+                            <li>Class I–II</li>
+                            <li>3 Hours</li>
+                            <li>Ages 5+</li>
+                            <li>$70 / person</li>
+                        </ul>
+                        <p>Ideal for families, first-time paddlers, and nature lovers. Drift along crystal-clear canyon water with gentle splash zones, scenic wildlife views, and a relaxed riverside snack break guided by our patient river crew.</p>
+                    </div>
+                </article>
+
+                <article class="trip-card">
+                    <img src="images/half-day-adventure.jpg" alt="Yellow raft filled with paddlers wearing red helmets navigating foamy turquoise rapids">
+                    <div class="trip-body">
+                        <h3>Half-Day Rapid Adventure</h3>
+                        <ul class="trip-meta">
+                            <li>Class II–III</li>
+                            <li>4 Hours</li>
+                            <li>Ages 8+</li>
+                            <li>$95 / person</li>
+                        </ul>
+                        <p>Our most popular run blends thrilling wave trains with calm canyon pools. Work together as a crew through lively rock channels while your experienced guide directs every stroke for an exciting half-day escape.</p>
+                    </div>
+                </article>
+
+                <article class="trip-card">
+                    <img src="images/angry-river.jpg" alt="Guided rafting crew steering through churning whitewater rapids between steep canyon rocks">
+                    <div class="trip-body">
+                        <h3>The Angry River Expedition</h3>
+                        <ul class="trip-meta">
+                            <li>Class III–IV</li>
+                            <li>6 Hours</li>
+                            <li>Ages 12+</li>
+                            <li>$145 / person</li>
+                        </ul>
+                        <p>Tackle twelve miles of continuous canyon whitewater packed with steep drops, boulder gardens, and big waves. Enjoy a fresh riverside lunch on a sandy bend before running the action-filled Lower Gorge rapids.</p>
+                    </div>
+                </article>
+
+                <article class="trip-card">
+                    <img src="images/team-work.jpg" alt="Rafters paddling hard through a huge splash of whitewater rapids">
+                    <div class="trip-body">
+                        <h3>Extreme Rapids Challenge</h3>
+                        <ul class="trip-meta">
+                            <li>Class IV–V</li>
+                            <li>7 Hours</li>
+                            <li>Ages 16+</li>
+                            <li>$185 / person</li>
+                        </ul>
+                        <p>Designed for thrill seekers and experienced paddlers ready for nonstop river power. Led by our senior Class V guides, this full-day run includes thorough safety drills, wetsuit gear, dry bags, and a hearty trail lunch.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="trips-table-section">
+            <h2>Compare All Available Trips</h2>
+            <p class="trips-intro">Review our full lineup of individual and group trips below to find the best match for your schedule and experience level.</p>
+            <table class="trips-table">
+                <caption>2026 White Water Rafting Trip Schedule &amp; Pricing</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Trip Name</th>
+                        <th scope="col">Difficulty</th>
+                        <th scope="col">Duration</th>
+                        <th scope="col">Min. Age</th>
+                        <th scope="col">Included Gear &amp; Extras</th>
+                        <th scope="col">Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Scenic Canyon Family Float</th>
+                        <td>Class I–II</td>
+                        <td>3 Hours</td>
+                        <td>5+</td>
+                        <td>Raft, life jacket, helmet, snack</td>
+                        <td>$70</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Half-Day Rapid Adventure</th>
+                        <td>Class II–III</td>
+                        <td>4 Hours</td>
+                        <td>8+</td>
+                        <td>Raft, life jacket, helmet, shuttle</td>
+                        <td>$95</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">The Angry River Expedition</th>
+                        <td>Class III–IV</td>
+                        <td>6 Hours</td>
+                        <td>12+</td>
+                        <td>Raft, life jacket, helmet, lunch</td>
+                        <td>$145</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Extreme Rapids Challenge</th>
+                        <td>Class IV–V</td>
+                        <td>7 Hours</td>
+                        <td>16+</td>
+                        <td>Raft, gear, wetsuit, dry bag, lunch</td>
+                        <td>$185</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Custom Group &amp; Team Retreat</th>
+                        <td>Class I–IV</td>
+                        <td>Half / Full Day</td>
+                        <td>8+</td>
+                        <td>All safety gear, custom catering</td>
+                        <td>From $80</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="table-wrapper">
+                <table class="trips-table">
+                    <caption>2026 White Water Rafting Trip Schedule &amp; Pricing</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Trip Name</th>
+                            <th scope="col">Difficulty</th>
+                            <th scope="col">Duration</th>
+                            <th scope="col">Min. Age</th>
+                            <th scope="col">Included Gear &amp; Extras</th>
+                            <th scope="col">Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Scenic Canyon Family Float</th>
+                            <td>Class I–II</td>
+                            <td>3 Hours</td>
+                            <td>5+</td>
+                            <td>Raft, life jacket, helmet, snack</td>
+                            <td>$70</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Half-Day Rapid Adventure</th>
+                            <td>Class II–III</td>
+                            <td>4 Hours</td>
+                            <td>8+</td>
+                            <td>Raft, life jacket, helmet, shuttle</td>
+                            <td>$95</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">The Angry River Expedition</th>
+                            <td>Class III–IV</td>
+                            <td>6 Hours</td>
+                            <td>12+</td>
+                            <td>Raft, life jacket, helmet, lunch</td>
+                            <td>$145</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Extreme Rapids Challenge</th>
+                            <td>Class IV–V</td>
+                            <td>7 Hours</td>
+                            <td>16+</td>
+                            <td>Raft, gear, wetsuit, dry bag, lunch</td>
+                            <td>$185</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Custom Group &amp; Team Retreat</th>
+                            <td>Class I–IV</td>
+                            <td>Half / Full Day</td>
+                            <td>8+</td>
+                            <td>All safety gear, custom catering</td>
+                            <td>From $80</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="trips-cta-grid">
+            <div class="trips-gear-box">
+                <h2>What Is Included on Every Trip</h2>
+                <ul class="trips-gear-list">
+                    <li>Commercial-grade non-motorized rafts and paddles</li>
+                    <li>Fitted USCG-approved life jackets and safety helmets</li>
+                    <li>Experienced, first-aid certified river guides</li>
+                    <li>Pre-launch paddle instruction and safety briefing</li>
+                    <li>Round-trip shuttle between our outpost and river launch</li>
+                </ul>
+            </div>
+
+            <div class="trips-contact-cta">
+                <h2>Ready to Reserve Your River Adventure?</h2>
+                <p>Have questions about river conditions, age requirements, or custom group packages? Reach out to our team and we will help you plan a safe, unforgettable rafting trip.</p>
+                <a href="contact.html" class="cta-button">Contact Us Today</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 | Whitewater Rafting | Fabio Bergami</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.png" alt="Facebook Icon">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.png" alt="LinkedIn Icon">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.png" alt="Instagram Icon">
+            </a>
+        </nav>
+    </footer>
 </body>
 
 </html>
